@@ -30,10 +30,7 @@
 ---
 ## Сруктура и этапы
 
-````markdown
 ## Структура проекта
-
-````markdown
 
 Assets/
 ├── Scenes/        Main.unity
