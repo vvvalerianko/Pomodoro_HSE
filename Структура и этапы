@@ -1,0 +1,21 @@
+## Структура проекта
+
+Assets/
+├── Scenes/        Main.unity
+├── Scripts/
+│   ├── Core/      PomodoroTimer.cs, TomatoGrowth.cs
+│   ├── Effects/   SliceSpawner.cs, DestroyOnFall.cs
+│   └── UI/        TimerUI.cs
+├── Prefabs/       Tomato.prefab, Slice.prefab
+├── Materials/     TomatoMat.mat, SliceMat.mat, BackgroundMat.mat
+└── Audio/         tick.wav, pop.wav
+
+## Этапы выполнения
+
+| Этап | Что сделано | Дата | Кто |
+|---|---|---|---|
+| 1 | Прототип сцены, помидор, камера, фон | 13.12 | Лукьяненко |
+| 2 | Логика таймера и ввод времени через UI | 15.12 | Лукьяненко |
+| 3 | Плавный рост помидора | 16.12 | Лукьяненко |
+| 4 | Распад на дольки, физика, триггер-пол | 17.12 | Лукьяненко |
+| 5 | Звук, полировка, сборка | 18.12 | Лукьяненко |
